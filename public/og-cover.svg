@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#141210"/>
+  <rect x="36" y="36" width="1128" height="558" rx="4" fill="#1C1916" stroke="rgba(242,236,225,0.12)"/>
+  <line x1="88" y1="112" x2="1112" y2="112" stroke="rgba(242,236,225,0.12)"/>
+  <text x="88" y="92" fill="#A89F91" font-family="monospace" font-size="16" letter-spacing="3">JINSON JAMES — PORTFOLIO / 2026</text>
+  <text x="1112" y="92" text-anchor="end" fill="#A89F91" font-family="monospace" font-size="16" letter-spacing="3">KERALA, IN</text>
+  <text x="88" y="200" fill="#D97746" font-family="monospace" font-size="16" letter-spacing="3">01 / INTRODUCTION</text>
+  <text x="88" y="316" fill="#F2ECE1" font-family="sans-serif" font-weight="800" font-size="88">Let’s know more</text>
+  <text x="88" y="408" fill="#F2ECE1" font-family="sans-serif" font-weight="800" font-size="88">about <tspan fill="#D97746" font-family="serif" font-style="italic" font-weight="400">Jinson.</tspan></text>
+  <text x="88" y="510" fill="#A89F91" font-family="sans-serif" font-size="24">Visual Designer &amp; Video Editor — shaping rhythm, interfaces, and motion.</text>
+</svg>
